@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voice Assistant</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <h1>Voice Assistant</h1>
+      <p class="sub">Tap <strong>Start talking</strong>, allow the microphone, and ask your question out loud.</p>
+    </header>
+
+    <section id="keybox" class="keybox" hidden>
+      <label for="apikey">Voice API key</label>
+      <div class="keyrow">
+        <input id="apikey" type="password" autocomplete="off" spellcheck="false" placeholder="avk_live_…">
+        <button id="savekey" class="ghost">Save in this browser</button>
+        <button id="forgetkey" class="ghost" hidden>Forget key</button>
+      </div>
+      <p class="hint">Stored only in this browser (localStorage). It is never part of the site's code.</p>
+    </section>
+
+    <section class="controls">
+      <label>Speed
+        <select id="speed">
+          <option value="slow">Slow</option>
+          <option value="normal" selected>Normal</option>
+          <option value="fast">Fast</option>
+          <option value="faster">Faster</option>
+        </select>
+      </label>
+      <button id="start" class="primary">Start talking</button>
+      <button id="hangup" class="ghost" hidden>Hang up</button>
+    </section>
+
+    <p id="status" class="status" role="status">Ready.</p>
+
+    <section class="grid">
+      <div class="panel">
+        <h2>Call</h2>
+        <div id="voice" class="voice-slot"><p class="empty">The voice widget appears here.</p></div>
+      </div>
+      <div class="panel">
+        <h2>Conversation</h2>
+        <ol id="log" class="log"></ol>
+      </div>
+    </section>
+  </main>
+  <script src="https://apex.aziro.io/voice/v1/embed.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

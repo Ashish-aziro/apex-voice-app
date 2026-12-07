@@ -1,0 +1,37 @@
+:root {
+  --ink: #0f1b2d; --muted: #5b6678; --line: #e3e7ee; --bg: #f6f8fb;
+  --accent: #2b50a1; --accent-ink: #fff; --error: #b42318;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink); background: var(--bg);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.shell { max-width: 1000px; margin: 0 auto; padding: 40px 20px; }
+h1 { margin: 0 0 6px; font-size: 28px; }
+h2 { margin: 0 0 12px; font-size: 15px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.sub { margin: 0; color: var(--muted); }
+.controls { display: flex; gap: 12px; align-items: end; margin: 24px 0 8px; flex-wrap: wrap; }
+label { display: grid; gap: 4px; font-size: 13px; color: var(--muted); }
+select, button { font: inherit; border-radius: 8px; padding: 10px 14px; }
+select { border: 1px solid var(--line); background: #fff; }
+button { border: 1px solid transparent; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+.primary { background: var(--accent); color: var(--accent-ink); font-weight: 600; }
+.ghost { background: #fff; border-color: var(--line); }
+.keybox { margin: 24px 0 0; padding: 14px 16px; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
+.keyrow { display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap; }
+.keyrow input { flex: 1 1 260px; font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; }
+.hint { margin: 8px 0 0; font-size: 13px; color: var(--muted); }
+.status { min-height: 1.4em; color: var(--muted); }
+.status.error { color: var(--error); }
+.grid { display: grid; grid-template-columns: 380px 1fr; gap: 20px; }
+@media (max-width: 800px) { .grid { grid-template-columns: 1fr; } }
+.panel { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+.voice-slot { min-height: 420px; display: grid; place-items: center; }
+.voice-slot iframe { width: 100%; height: 420px; border: 0; }
+.empty { color: var(--muted); font-size: 14px; }
+.log { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; max-height: 520px; overflow: auto; }
+.line { padding: 10px 12px; border-radius: 10px; background: var(--bg); }
+.line.user { background: #eef2fb; }
+.who { font-size: 12px; font-weight: 600; color: var(--muted); }
+.line p { margin: 4px 0 0; white-space: pre-wrap; }

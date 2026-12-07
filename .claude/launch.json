@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "apex-voice-app",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["C:/apex-voice-app/server.py"],
+      "port": 8790
+    }
+  ]
+}
